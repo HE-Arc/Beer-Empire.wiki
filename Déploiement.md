@@ -25,3 +25,8 @@ De manières à rajouter la gestion des fichiers statique lors du déploiement i
     ```ruby
     execute "python3.6 #{release_path}/BeerEmpire/manage.py collectstatic --no-input"
     ```
+Base de données
+---------------
+
+Nous avons décidé de ne pas automatiser les migrations de la base de données par capistrano.
+Il faut donc exécuter la commande `python manage.py migrate` pour lancer les migrations de la base de données.
