@@ -1,0 +1,1 @@
+Etant données que la totalité de View de notre application nécessitait que l'utilisateur soit logué et que le profile soit envoyé au template, nous avons créer une classe de base (`GameViewBase`), héritant elle même de `TemplateView` et `LoginRequiredMixin`, qui et hérité par les classes utilisées pour les Views.
