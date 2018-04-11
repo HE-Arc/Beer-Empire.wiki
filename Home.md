@@ -4,7 +4,7 @@ Beer-Empire!
 Introduction
 ------------
 
-Beer-Empire est un jeu de gestion d'une brasserie de bière basé sur le principe de Cookie Clicker. Le joueur de cliquer pour obtenir des ressources lui permettant de fabriquer des bières qu'il vendra pour de l'argent utilisable pour acheté des employés qu'il peut utiliser pour la création automatique de ressources.
+Beer-Empire est un jeu de gestion d'une brasserie de bière basé sur le principe de Cookie Clicker. Le joueur doit cliquer pour obtenir des ressources lui permettant de fabriquer des bières qu'il vendra pour de l'argent utilisable pour acheté des employés qu'il peut utiliser pour la création automatique de ressources.
 
 Contenu
 -------
