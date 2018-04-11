@@ -10,6 +10,6 @@ Contenu
 -------
 
 * [Modèle de données](https://github.com/HE-Arc/Beer-Empire/wiki/Modèle-de-données)
-* Classes des Views
-* Couleur de bière dynamique
+* [Classes des Views](https://github.com/HE-Arc/Beer-Empire/wiki/Classes-des-Views)
+* [https://github.com/HE-Arc/Beer-Empire/wiki/Couleur-de-bière-dynamique](Couleur de bière dynamique)
 * [Déploiement](https://github.com/HE-Arc/Beer-Empire/wiki/Déploiement)
