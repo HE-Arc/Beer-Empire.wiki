@@ -12,4 +12,4 @@ Contenu
 * Modèle de données
 * Classes des Views
 * Couleur de bière dynamique
-* Déploiement
+* [Déploiement](https://github.com/HE-Arc/Beer-Empire/wiki/Déploiement)
