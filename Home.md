@@ -9,7 +9,7 @@ Beer-Empire est un jeu de gestion d'une brasserie de bière basé sur le princip
 Contenu
 -------
 
-* Modèle de données
+* [Modèle de données](https://github.com/HE-Arc/Beer-Empire/wiki/Modèle-de-données)
 * Classes des Views
 * Couleur de bière dynamique
 * [Déploiement](https://github.com/HE-Arc/Beer-Empire/wiki/Déploiement)
